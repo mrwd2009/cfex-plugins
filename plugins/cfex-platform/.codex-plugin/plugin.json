@@ -11,7 +11,7 @@
     "composerIcon": "./assets/logo192.png"
   },
   "name": "cfex-platform",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Access CFEX organization context and hourly meter usage through the hosted CFEX MCP server.",
   "author": {
     "name": "Derek Wu",

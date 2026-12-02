@@ -3,25 +3,7 @@
   "mcpServers": {
     "cfex": {
       "type": "streamable-http",
-      "url": "https://apps-infra.cfexcloud.com/api/m2m/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "client": {
-              "mode": "cimd"
-            },
-            "baseScopes": [
-              "client:mcp:read",
-              "client:mcp:write"
-            ],
-            "defaultScopes": [
-              "client:mcp:read",
-              "client:mcp:write"
-            ]
-          }
-        }
-      }
+      "url": "https://apps-infra.cfexcloud.com/api/m2m/mcp"
     }
   }
 }
