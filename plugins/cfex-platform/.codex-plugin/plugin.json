@@ -1,0 +1,22 @@
+{
+  "interface": {
+    "capabilities": [],
+    "category": "Data & Analytics",
+    "defaultPrompt": "Show my current CFEX user and organization.",
+    "developerName": "Derek Wu",
+    "displayName": "CFEX Platform",
+    "longDescription": "Connect your CFEX account to inspect your current user and organization and retrieve hourly meter usage for analysis. Uses your CFEX OAuth authorization and organization context.",
+    "shortDescription": "Analyze CFEX meter usage",
+    "logo": "./assets/logo192.png",
+    "composerIcon": "./assets/logo192.png"
+  },
+  "name": "cfex-platform",
+  "version": "0.1.2",
+  "description": "Access CFEX organization context and hourly meter usage through the hosted CFEX MCP server.",
+  "author": {
+    "name": "Derek Wu",
+    "email": "wudi.link.me@gmail.com"
+  },
+  "keywords": [],
+  "mcpServers": "./.mcp.json"
+}

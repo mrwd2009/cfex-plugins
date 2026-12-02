@@ -1,0 +1,20 @@
+{
+  "name": "cfex-plugins",
+  "interface": {
+    "displayName": "CFEX Plugins"
+  },
+  "plugins": [
+    {
+      "name": "cfex-platform",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cfex-platform"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    }
+  ]
+}
