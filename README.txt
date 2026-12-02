@@ -13,6 +13,6 @@ Refresh the marketplace
 codex plugin marketplace upgrade cfex-plugins
 Use the desktop app to update/reinstall the plugin if prompted, and start a new chat.
 
-This repository distributes plugin files, not the CFEX server. The server remains hosted at https://apps-infra.cfexcloud.com/api/m2m/mcp. Each customer authorizes their own CFEX account.
+This repository distributes plugin files, not the CFEX server. The server remains hosted at https://apps.cfexcloud.com/api/m2m/mcp. Each customer authorizes their own CFEX account.
 
 Publishing the local marketplace does not change the separately saved private plugin. Keep both releases synchronized if maintaining both distribution routes.

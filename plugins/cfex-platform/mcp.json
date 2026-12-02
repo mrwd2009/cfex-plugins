@@ -3,7 +3,7 @@
   "mcpServers": {
     "cfex": {
       "type": "streamable-http",
-      "url": "https://apps-infra.cfexcloud.com/api/m2m/mcp"
+      "url": "https://apps.cfexcloud.com/api/m2m/mcp"
     }
   }
 }
